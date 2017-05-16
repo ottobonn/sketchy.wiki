@@ -21,4 +21,8 @@
       ./intera
 * Start the ROS-to-redis binding script
   
-      TODO
+      ./ros_redis_torque_driver.py
+* Start the controller *without* the simulator
+
+      cd ~/Documents/sketchy/bin
+      ./controller resources/controller/world.urdf resources/controller/sawyer.urdf sawyer ../sample-trajectories/squares.json
