@@ -21,8 +21,12 @@
       ./intera
 * Start the ROS-to-redis binding script
   
-      ./ros_redis_torque_driver.py
-* Start the controller *without* the simulator
+      cd ../sketchy/src/ros
+      ./ros_redis_joint_angle_driver.py
+
+## In a separate terminal
+
+* Run the simulator with the desired trajectory
 
       cd ~/Documents/sketchy/bin
-      ./controller resources/controller/world.urdf resources/controller/sawyer.urdf sawyer ../sample-trajectories/squares.json
+      ./run_controller.sh controller resources/controller/world.urdf resources/controller/sawyer.urdf sawyer ../sample-trajectories/squares.json
